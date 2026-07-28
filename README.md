@@ -1,2 +1,16 @@
 # FiveLight
-The official FiveLight platform for GTA V multiplayer, including the launcher, backend services, update system, diagnostics, and developer tools.
+
+A modern GTA V multiplayer launcher.
+
+## Status
+
+🚧 Under Development
+
+## Features
+
+- One-click Install
+- Automatic Updates
+- GTA V Detection
+- ScriptHook Installation
+- RageCoop Installation
+- Secure Downloads
